@@ -79,6 +79,10 @@
               </svg>
               Support Our Mission
             </a>
+            <a href="<?php echo url('partners#donate-now'); ?>"
+              class="inline-flex items-center px-8 py-4 rounded-xl bg-amber-400 text-gray-900 font-bold text-lg shadow-lg hover:bg-amber-300 hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+              Donate Now
+            </a>
           </div>
 
           <div class="flex flex-wrap items-center gap-6 text-white/80 text-sm">
