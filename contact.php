@@ -111,7 +111,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       </p>
 
       <div class="flex flex-wrap gap-4">
-        <a href="mailto:info@rcnmissionhospital.org"
+        <a href="mailto:rcnmedicalcenter@gmail.com"
           class="inline-flex items-center px-6 py-3 rounded-lg font-medium text-white transition-all duration-300 transform hover:scale-105 shadow-lg"
           style="background: <?php echo RCN_GRADIENT; ?>">
           Email Us
@@ -146,8 +146,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </svg>
           </div>
           <h3 class="font-semibold text-gray-900 mb-2">Email Us</h3>
-          <p class="text-gray-600 text-sm">info@rcnmissionhospital.org</p>
-          <a href="mailto:info@rcnmissionhospital.org"
+          <p class="text-gray-600 text-sm">rcnmedicalcenter@gmail.com</p>
+          <a href="mailto:rcnmedicalcenter@gmail.com"
             class="inline-block mt-3 text-orange-600 hover:text-orange-700 text-sm font-medium transition-colors duration-200">
             Send Email
           </a>

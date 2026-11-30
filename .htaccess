@@ -29,5 +29,8 @@ RewriteRule ^trips/upcoming/?$ trips.php?view=upcoming [L,QSA]
 RewriteRule ^trips/past/?$ trips.php?view=past [L,QSA]
 RewriteRule ^trips/([0-9]+)/?$ trips/view.php?id=$1 [L,QSA]
 
+# Clean URL for the admin sign-in page
+RewriteRule ^admin/login/?$ admin/login.php [L,QSA]
+
 # Map single-segment paths to .php files (e.g., /about -> about.php)
 RewriteRule ^([^/]+)/?$ $1.php [L,QSA]
