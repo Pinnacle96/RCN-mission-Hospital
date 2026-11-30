@@ -39,49 +39,74 @@ $gatewayAvailability = [
 ];
 ?>
 
-<section class="relative overflow-hidden bg-slate-950 text-white">
-  <div class="absolute inset-0 opacity-25" style="background-image: url('<?php echo url('assets/images/hero4.jpg'); ?>'); background-size: cover; background-position: center;"></div>
+<section id="giving-guide" class="relative overflow-hidden bg-slate-950 text-white">
+  <div class="absolute inset-0 opacity-20" style="background-image: url('<?php echo url('assets/images/hero4.jpg'); ?>'); background-size: cover; background-position: center;"></div>
   <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900/95 to-blue-950/95"></div>
-  <div class="relative max-w-7xl mx-auto px-4 py-24 lg:py-28">
-    <div class="grid lg:grid-cols-[1.15fr_0.85fr] gap-12 items-center">
+  <div class="relative mx-auto max-w-7xl px-4 py-8 md:py-10">
+    <div class="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
       <div>
-        <div class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm text-blue-100 mb-6">
-          <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
-          Global Giving. Local Healing. Gospel Impact.
+        <div class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-blue-100">
+          <span class="h-2 w-2 rounded-full bg-emerald-400"></span> Giving options
         </div>
-        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
-          Partner With Us Through
-          <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-300 to-yellow-200">Secure Giving</span>
-        </h1>
-        <p class="text-lg md:text-xl text-slate-200 max-w-3xl leading-relaxed mb-8">
-          Online donations are currently available in NGN through Paystack. International supporters can use the bank transfer details below while additional online currencies and gateways are being configured.
-        </p>
-        <div class="flex flex-wrap gap-4">
-          <a href="#donate-now" class="inline-flex items-center justify-center rounded-xl px-7 py-4 font-semibold text-white shadow-xl hover:opacity-95" style="background: <?php echo RCN_GRADIENT; ?>;">
-            Start Giving
-          </a>
-          <a href="#giving-guide" class="inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/5 px-7 py-4 font-semibold text-white hover:bg-white/10">
-            Compare Options
-          </a>
-        </div>
+        <h1 class="mt-3 text-3xl font-bold leading-tight md:text-4xl">Support missions and compassionate care</h1>
+        <p class="mt-2 max-w-3xl text-sm leading-relaxed text-slate-300 md:text-base">Choose an available channel below. Online checkout currently supports NGN through Paystack.</p>
       </div>
-      <div class="grid sm:grid-cols-2 gap-4">
-        <div class="rounded-3xl border border-white/10 bg-white/10 p-6 backdrop-blur">
-          <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-2">Online Gateway</div>
-          <div class="text-3xl font-bold mb-2">Paystack</div>
-          <p class="text-sm text-slate-200">Available for online donations in NGN.</p>
+      <a href="#donate-now" class="inline-flex shrink-0 items-center justify-center rounded-xl px-5 py-3 font-semibold text-white shadow-lg transition hover:opacity-90" style="background: <?php echo RCN_GRADIENT; ?>;">Donate online</a>
+    </div>
+
+    <div id="giving-options" class="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+      <article class="rounded-2xl border border-white/10 bg-white p-5 text-slate-900 shadow-lg">
+        <div class="flex items-center justify-between gap-3">
+          <h2 class="text-lg font-bold">Online giving</h2>
+          <span class="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-bold text-emerald-800">Available</span>
         </div>
-        <div class="rounded-3xl border border-white/10 bg-white/10 p-6 backdrop-blur">
-          <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-2">Online Currency</div>
-          <div class="text-3xl font-bold mb-2">NGN</div>
-          <p class="text-sm text-slate-200">USD, GBP, and EUR bank transfer details are listed below.</p>
+        <div class="mt-3 rounded-xl bg-emerald-50 p-3">
+          <div class="flex items-center justify-between gap-2"><span class="font-semibold text-emerald-950">Paystack</span><span class="text-xs font-semibold text-emerald-700">NGN</span></div>
+          <p class="mt-1 text-xs text-emerald-900">One-time and monthly checkout</p>
         </div>
-        <div class="rounded-3xl border border-white/10 bg-white/10 p-6 backdrop-blur sm:col-span-2">
-          <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-2">Why It Matters</div>
-          <p class="text-slate-100 leading-relaxed">
-            Your support funds medical outreach, mission logistics, medicines, training, and compassionate care for communities in need.
-          </p>
+        <div class="mt-2 flex items-center justify-between gap-2 rounded-xl bg-slate-50 px-3 py-2"><span class="text-sm font-medium text-slate-700">PayPal</span><span class="rounded-full bg-amber-100 px-2 py-1 text-[11px] font-semibold text-amber-800">Coming soon</span></div>
+        <div class="mt-2 flex items-center justify-between gap-2 rounded-xl bg-slate-50 px-3 py-2"><span class="text-sm font-medium text-slate-700">Flutterwave</span><span class="rounded-full bg-amber-100 px-2 py-1 text-[11px] font-semibold text-amber-800">Coming soon</span></div>
+      </article>
+
+      <article class="rounded-2xl border border-white/10 bg-white p-5 text-slate-900 shadow-lg">
+        <div class="flex items-center justify-between gap-3"><h2 class="text-lg font-bold">Interac e-Transfer</h2><span class="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-bold text-emerald-800">Canada</span></div>
+        <p class="mt-2 text-sm text-slate-600">Send your donation to this email address.</p>
+        <div class="mt-4 break-all rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-sm font-semibold text-slate-900">rcnmedicalmissions@gmail.com</div>
+        <button type="button" class="mt-3 w-full rounded-xl bg-emerald-800 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2" onclick="copyText('rcnmedicalmissions@gmail.com', 'Interac email copied')">Copy email</button>
+      </article>
+
+      <article class="rounded-2xl border border-white/10 bg-white p-5 text-slate-900 shadow-lg">
+        <div class="flex items-center justify-between gap-3"><h2 class="text-lg font-bold">Zelle</h2><span class="rounded-full bg-blue-100 px-2.5 py-1 text-xs font-bold text-blue-800">USA</span></div>
+        <p class="mt-2 text-sm text-slate-600">Send your donation to this email address.</p>
+        <div class="mt-4 break-all rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-sm font-semibold text-slate-900">rcnmedicalmissions@gmail.com</div>
+        <button type="button" class="mt-3 w-full rounded-xl bg-blue-800 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2" onclick="copyText('rcnmedicalmissions@gmail.com', 'Zelle email copied')">Copy email</button>
+      </article>
+
+      <article class="rounded-2xl border border-white/10 bg-white p-5 text-slate-900 shadow-lg">
+        <div class="flex items-center justify-between gap-3"><h2 class="text-lg font-bold">TapTap / LemFi</h2><span class="rounded-full bg-violet-100 px-2.5 py-1 text-xs font-bold text-violet-800">Transfer</span></div>
+        <p class="mt-2 text-sm text-slate-600">Use these recipient details in the app.</p>
+        <dl class="mt-3 space-y-2 text-sm">
+          <div class="flex justify-between gap-2"><dt class="text-slate-500">Bank</dt><dd class="font-semibold text-slate-900">First Bank</dd></div>
+          <div class="flex justify-between gap-2"><dt class="text-slate-500">Account name</dt><dd class="text-right font-semibold text-slate-900">RCN Medical Center Ltd/gte</dd></div>
+          <div class="flex justify-between gap-2"><dt class="text-slate-500">Account no.</dt><dd class="font-mono font-bold tracking-wide text-slate-950">2045571486</dd></div>
+        </dl>
+        <button type="button" class="mt-3 w-full rounded-xl bg-violet-800 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-violet-900 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:ring-offset-2" onclick="copyText('First Bank | RCN Medical Center Ltd/gte | 2045571486', 'TapTap / LemFi bank details copied')">Copy bank details</button>
+      </article>
+    </div>
+
+    <div class="mt-3 rounded-2xl border border-white/10 bg-white p-5 text-slate-900 shadow-lg sm:p-6">
+      <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+        <div>
+          <h2 class="text-lg font-bold">Direct bank transfer</h2>
+          <p class="mt-1 text-sm text-slate-600">Guaranty Trust Bank · RCN MEDICAL CENTER LTDGTE · SWIFT GTBINGLA</p>
         </div>
+        <span class="w-fit rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600">Manual option</span>
+      </div>
+      <div class="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="flex items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2"><div><div class="text-xs font-bold uppercase tracking-wide text-slate-500">NGN</div><div class="font-mono font-bold text-slate-950">3003878404</div></div><button type="button" class="text-xs font-semibold text-blue-700 hover:underline" onclick="copyText('GUARANTY TRUST BANK | RCN MEDICAL CENTER LTDGTE | 3003878404 | SWIFT: GTBINGLA', 'NGN details copied')">Copy</button></div>
+        <div class="flex items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2"><div><div class="text-xs font-bold uppercase tracking-wide text-slate-500">USD</div><div class="font-mono font-bold text-slate-950">3003878428</div></div><button type="button" class="text-xs font-semibold text-blue-700 hover:underline" onclick="copyText('GUARANTY TRUST BANK | RCN MEDICAL CENTER LTDGTE | 3003878428 | SWIFT: GTBINGLA', 'USD details copied')">Copy</button></div>
+        <div class="flex items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2"><div><div class="text-xs font-bold uppercase tracking-wide text-slate-500">GBP</div><div class="font-mono font-bold text-slate-950">3003878318</div></div><button type="button" class="text-xs font-semibold text-blue-700 hover:underline" onclick="copyText('GUARANTY TRUST BANK | RCN MEDICAL CENTER LTDGTE | 3003878318 | SWIFT: GTBINGLA', 'GBP details copied')">Copy</button></div>
+        <div class="flex items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2"><div><div class="text-xs font-bold uppercase tracking-wide text-slate-500">EUR</div><div class="font-mono font-bold text-slate-950">3003878291</div></div><button type="button" class="text-xs font-semibold text-blue-700 hover:underline" onclick="copyText('GUARANTY TRUST BANK | RCN MEDICAL CENTER LTDGTE | 3003878291 | SWIFT: GTBINGLA', 'EUR details copied')">Copy</button></div>
       </div>
     </div>
   </div>
@@ -159,97 +184,13 @@ $gatewayAvailability = [
               <button type="submit" id="donationSubmit" class="inline-flex items-center justify-center rounded-2xl px-7 py-4 font-semibold text-white shadow-lg hover:opacity-95" style="background: <?php echo RCN_GRADIENT; ?>;">
                 Continue To Secure Checkout
               </button>
-              <span class="text-sm text-slate-500">You can also use the manual bank transfer details on the right.</span>
+              <span class="text-sm text-slate-500">Other giving channels and bank details are shown at the top of this page.</span>
             </div>
           </form>
         </div>
       </div>
 
       <div class="space-y-6">
-        <div id="giving-guide" class="rounded-3xl border border-slate-200 bg-white p-7 shadow-lg">
-          <h3 class="text-2xl font-bold text-slate-900 mb-5">Online Giving</h3>
-          <div class="rounded-2xl border border-emerald-100 bg-emerald-50 p-5">
-            <div class="flex items-center justify-between gap-3">
-              <div class="font-semibold text-emerald-950">Paystack</div>
-              <span class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-emerald-700">Available</span>
-            </div>
-            <p class="mt-2 text-sm leading-relaxed text-emerald-900">Secure online checkout is currently available for NGN donations. Additional online currencies and gateways are being configured.</p>
-          </div>
-          <div class="mt-4 grid gap-3 sm:grid-cols-2">
-            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-              <div class="flex items-center justify-between gap-3">
-                <div class="font-semibold text-slate-800">PayPal</div>
-                <span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800">Coming soon</span>
-              </div>
-              <p class="mt-2 text-sm leading-relaxed text-slate-600">Online donations through PayPal are being configured.</p>
-            </div>
-            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-              <div class="flex items-center justify-between gap-3">
-                <div class="font-semibold text-slate-800">Flutterwave</div>
-                <span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800">Coming soon</span>
-              </div>
-              <p class="mt-2 text-sm leading-relaxed text-slate-600">Online donations through Flutterwave are being configured.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="rounded-3xl border border-slate-200 bg-white p-7 shadow-lg">
-          <div class="flex items-center justify-between mb-4">
-            <h3 class="text-2xl font-bold text-slate-900">Bank Transfer</h3>
-            <span class="rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-700">Manual Option</span>
-          </div>
-          <div class="space-y-4">
-            <div class="rounded-2xl border border-slate-200 p-4">
-              <div class="flex items-center justify-between mb-2">
-                <span class="font-semibold text-slate-900">NGN Account</span>
-                <button type="button" class="text-sm font-semibold text-blue-600 hover:text-blue-700" onclick="copyText('GUARANTY TRUST BANK | RCN MEDICAL CENTER LTDGTE | 3003878404 | SWIFT: GTBINGLA', 'NGN details copied')">Copy</button>
-              </div>
-              <div class="text-sm text-slate-600 space-y-1">
-                <div>Bank: GUARANTY TRUST BANK</div>
-                <div>Account Name: RCN MEDICAL CENTER LTDGTE</div>
-                <div>Account Number: <span class="font-mono text-slate-900">3003878404</span></div>
-                <div>SWIFT Code: <span class="font-mono text-slate-900">GTBINGLA</span></div>
-              </div>
-            </div>
-            <div class="rounded-2xl border border-slate-200 p-4">
-              <div class="flex items-center justify-between mb-2">
-                <span class="font-semibold text-slate-900">USD Account</span>
-                <button type="button" class="text-sm font-semibold text-blue-600 hover:text-blue-700" onclick="copyText('GUARANTY TRUST BANK | RCN MEDICAL CENTER LTDGTE | 3003878428 | SWIFT: GTBINGLA', 'USD details copied')">Copy</button>
-              </div>
-              <div class="text-sm text-slate-600 space-y-1">
-                <div>Bank: GUARANTY TRUST BANK</div>
-                <div>Account Name: RCN MEDICAL CENTER LTDGTE</div>
-                <div>Account Number: <span class="font-mono text-slate-900">3003878428</span></div>
-                <div>SWIFT Code: <span class="font-mono text-slate-900">GTBINGLA</span></div>
-              </div>
-            </div>
-            <div class="rounded-2xl border border-slate-200 p-4">
-              <div class="flex items-center justify-between mb-2">
-                <span class="font-semibold text-slate-900">GBP Account</span>
-                <button type="button" class="text-sm font-semibold text-blue-600 hover:text-blue-700" onclick="copyText('GUARANTY TRUST BANK | RCN MEDICAL CENTER LTDGTE | 3003878318 | SWIFT: GTBINGLA', 'GBP details copied')">Copy</button>
-              </div>
-              <div class="text-sm text-slate-600 space-y-1">
-                <div>Bank: GUARANTY TRUST BANK</div>
-                <div>Account Name: RCN MEDICAL CENTER LTDGTE</div>
-                <div>Account Number: <span class="font-mono text-slate-900">3003878318</span></div>
-                <div>SWIFT Code: <span class="font-mono text-slate-900">GTBINGLA</span></div>
-              </div>
-            </div>
-            <div class="rounded-2xl border border-slate-200 p-4">
-              <div class="flex items-center justify-between mb-2">
-                <span class="font-semibold text-slate-900">EUR Account</span>
-                <button type="button" class="text-sm font-semibold text-blue-600 hover:text-blue-700" onclick="copyText('GUARANTY TRUST BANK | RCN MEDICAL CENTER LTDGTE | 3003878291 | SWIFT: GTBINGLA', 'EUR details copied')">Copy</button>
-              </div>
-              <div class="text-sm text-slate-600 space-y-1">
-                <div>Bank: GUARANTY TRUST BANK</div>
-                <div>Account Name: RCN MEDICAL CENTER LTDGTE</div>
-                <div>Account Number: <span class="font-mono text-slate-900">3003878291</span></div>
-                <div>SWIFT Code: <span class="font-mono text-slate-900">GTBINGLA</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
         <div class="rounded-3xl border border-slate-200 bg-slate-950 p-7 text-white shadow-lg">
           <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-3">Monthly Impact</div>
           <div class="space-y-3">
@@ -258,95 +199,29 @@ $gatewayAvailability = [
             <div class="rounded-2xl bg-white/10 p-4">Helps the team respond faster to urgent and seasonal medical needs.</div>
           </div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="bg-slate-50 py-20">
-  <div class="mx-auto max-w-7xl px-4">
-    <div class="mb-10 max-w-3xl">
-      <div class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700">International &amp; Direct Giving</div>
-      <h2 class="text-3xl font-bold text-slate-950 md:text-4xl">More ways to support the mission</h2>
-      <p class="mt-3 text-lg leading-relaxed text-slate-600">Choose the transfer option available in your country. These direct methods are separate from online checkout.</p>
-    </div>
-
-    <div class="grid gap-6 lg:grid-cols-3">
-      <article class="group rounded-3xl border border-slate-200 bg-gradient-to-br from-white to-emerald-50 p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
-        <div class="flex items-start justify-between gap-4">
-          <div>
-            <span class="inline-flex rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-800">Canada</span>
-            <h3 class="mt-4 text-xl font-bold text-slate-950">Interac e-Transfer</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-600">Send your donation by Interac e-Transfer to:</p>
-          </div>
-          <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-emerald-700 text-white" aria-hidden="true">
-            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 6.75A2.25 2.25 0 0 1 5.25 4.5h13.5A2.25 2.25 0 0 1 21 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 17.25V6.75Z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m4 6 8 6 8-6"/></svg>
+        <div class="rounded-3xl border border-slate-200 bg-slate-50 p-7 shadow-lg">
+          <div class="text-sm uppercase tracking-[0.2em] text-blue-700 mb-3">Why Monthly Giving</div>
+          <h3 class="text-2xl font-bold text-slate-900 mb-4">Predictable Support Creates Sustainable Impact</h3>
+          <div class="space-y-3 text-sm leading-relaxed text-slate-600">
+            <p>Monthly partners help us plan mission schedules, stock medical supplies, and sustain outreach beyond one-off campaigns.</p>
+            <p>Recurring giving also helps the team commit to follow-up care, volunteer coordination, and community health support with confidence.</p>
           </div>
         </div>
-        <div class="mt-6 break-all rounded-2xl border border-emerald-100 bg-white px-4 py-4 font-semibold text-slate-900">rcnmedicalmissions@gmail.com</div>
-        <button type="button" class="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-emerald-800 px-5 py-3 font-semibold text-white transition hover:bg-emerald-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2" onclick="copyText('rcnmedicalmissions@gmail.com', 'Interac email copied')">Copy email</button>
-      </article>
-
-      <article class="group rounded-3xl border border-slate-200 bg-gradient-to-br from-white to-violet-50 p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
-        <div class="flex items-start justify-between gap-4">
-          <div>
-            <span class="inline-flex rounded-full bg-violet-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-violet-800">United States</span>
-            <h3 class="mt-4 text-xl font-bold text-slate-950">Zelle</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-600">Send your donation through Zelle to:</p>
-          </div>
-          <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-violet-700 text-lg font-extrabold text-white" aria-hidden="true">Z</div>
-        </div>
-        <div class="mt-6 break-all rounded-2xl border border-violet-100 bg-white px-4 py-4 font-semibold text-slate-900">rcnmedicalmissions@gmail.com</div>
-        <button type="button" class="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-violet-800 px-5 py-3 font-semibold text-white transition hover:bg-violet-900 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:ring-offset-2" onclick="copyText('rcnmedicalmissions@gmail.com', 'Zelle email copied')">Copy email</button>
-      </article>
-
-      <article class="group rounded-3xl border border-slate-200 bg-gradient-to-br from-white to-blue-50 p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
-        <div class="flex items-start justify-between gap-4">
-          <div>
-            <span class="inline-flex rounded-full bg-blue-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-blue-800">TapTap or LemFi</span>
-            <h3 class="mt-4 text-xl font-bold text-slate-950">Bank transfer</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-600">Use these recipient details in the TapTap or LemFi app.</p>
-          </div>
-          <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-blue-800 text-white" aria-hidden="true">
-            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m3 9 9-5 9 5M5 10v8m4-8v8m5-8v8m4-8v8M3 20h18M2 9h20"/></svg>
-          </div>
-        </div>
-        <dl class="mt-6 space-y-3 rounded-2xl border border-blue-100 bg-white p-4 text-sm">
-          <div class="flex justify-between gap-3"><dt class="text-slate-500">Bank</dt><dd class="text-right font-semibold text-slate-900">First Bank</dd></div>
-          <div class="flex justify-between gap-3"><dt class="text-slate-500">Account name</dt><dd class="text-right font-semibold text-slate-900">RCN Medical Center Ltd/gte</dd></div>
-          <div class="flex justify-between gap-3"><dt class="text-slate-500">Account number</dt><dd class="font-mono text-right font-bold tracking-wide text-slate-950">2045571486</dd></div>
-        </dl>
-        <button type="button" class="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-blue-900 px-5 py-3 font-semibold text-white transition hover:bg-blue-950 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2" onclick="copyText('First Bank | RCN Medical Center Ltd/gte | 2045571486', 'TapTap / LemFi bank details copied')">Copy bank details</button>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="bg-white py-20">
-  <div class="max-w-7xl mx-auto px-4">
-    <div class="grid lg:grid-cols-2 gap-8">
-      <div class="rounded-3xl border border-slate-200 bg-slate-50 p-8">
-        <div class="text-sm uppercase tracking-[0.2em] text-blue-700 mb-3">Why Monthly Giving</div>
-        <h2 class="text-3xl font-bold text-slate-900 mb-4">Predictable Support Creates Sustainable Impact</h2>
-        <div class="space-y-4 text-slate-600 leading-relaxed">
-          <p>Monthly partners help us plan mission schedules, stock medical supplies, and sustain outreach beyond one-off campaigns.</p>
-          <p>Recurring giving also helps the team commit to follow-up care, volunteer coordination, and community health support with confidence.</p>
-        </div>
-      </div>
-      <div class="rounded-3xl border border-slate-200 bg-slate-950 p-8 text-white">
-        <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-3">Questions</div>
-        <div class="space-y-5 text-slate-200">
-          <div>
-            <div class="font-semibold text-white mb-1">Is my donation secure?</div>
-            <p class="text-sm">Paystack sends online donations through secure checkout, and successful payments are re-verified server-side before confirmation.</p>
-          </div>
-          <div>
-            <div class="font-semibold text-white mb-1">Which gateway should I use internationally?</div>
-            <p class="text-sm">Online checkout currently supports NGN through Paystack. For international donations, use one of the direct giving options or bank transfer details above.</p>
-          </div>
-          <div>
-            <div class="font-semibold text-white mb-1">Can I still give by transfer?</div>
-            <p class="text-sm">Yes. Manual bank transfer details for NGN, USD, GBP, and EUR remain available on this page.</p>
+        <div class="rounded-3xl border border-slate-200 bg-slate-950 p-7 text-white shadow-lg">
+          <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-4">Questions</div>
+          <div class="space-y-4 text-slate-200">
+            <div>
+              <div class="font-semibold text-white mb-1">Is my donation secure?</div>
+              <p class="text-sm">Paystack sends online donations through secure checkout, and successful payments are re-verified server-side before confirmation.</p>
+            </div>
+            <div>
+              <div class="font-semibold text-white mb-1">Which gateway should I use internationally?</div>
+              <p class="text-sm">Online checkout currently supports NGN through Paystack. For international donations, use one of the direct giving options or bank transfer details above.</p>
+            </div>
+            <div>
+              <div class="font-semibold text-white mb-1">Can I still give by transfer?</div>
+              <p class="text-sm">Yes. Manual bank transfer details for NGN, USD, GBP, and EUR remain available at the top of this page.</p>
+            </div>
           </div>
         </div>
       </div>
