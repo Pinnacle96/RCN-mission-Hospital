@@ -167,19 +167,28 @@ $gatewayAvailability = [
 
       <div class="space-y-6">
         <div id="giving-guide" class="rounded-3xl border border-slate-200 bg-white p-7 shadow-lg">
-          <h3 class="text-2xl font-bold text-slate-900 mb-5">Gateway Guide</h3>
-          <div class="space-y-4">
-            <div class="rounded-2xl border border-blue-100 bg-blue-50 p-4">
-              <div class="font-semibold text-blue-900">PayPal</div>
-              <p class="mt-1 text-sm text-blue-800">Best for USD, GBP, and EUR international donor familiarity and broad donor comfort.</p>
+          <h3 class="text-2xl font-bold text-slate-900 mb-5">Online Giving</h3>
+          <div class="rounded-2xl border border-emerald-100 bg-emerald-50 p-5">
+            <div class="flex items-center justify-between gap-3">
+              <div class="font-semibold text-emerald-950">Paystack</div>
+              <span class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-emerald-700">Available</span>
             </div>
-            <div class="rounded-2xl border border-emerald-100 bg-emerald-50 p-4">
-              <div class="font-semibold text-emerald-900">Paystack</div>
-              <p class="mt-1 text-sm text-emerald-800">Best for NGN donations with strong Nigeria-focused checkout.</p>
+            <p class="mt-2 text-sm leading-relaxed text-emerald-900">Secure online checkout is currently available for NGN donations. Additional online currencies and gateways are being configured.</p>
+          </div>
+          <div class="mt-4 grid gap-3 sm:grid-cols-2">
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div class="flex items-center justify-between gap-3">
+                <div class="font-semibold text-slate-800">PayPal</div>
+                <span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800">Coming soon</span>
+              </div>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">Online donations through PayPal are being configured.</p>
             </div>
-            <div class="rounded-2xl border border-purple-100 bg-purple-50 p-4">
-              <div class="font-semibold text-purple-900">Flutterwave</div>
-              <p class="mt-1 text-sm text-purple-800">Best for broader international card and multi-currency coverage across USD, GBP, EUR, and NGN.</p>
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div class="flex items-center justify-between gap-3">
+                <div class="font-semibold text-slate-800">Flutterwave</div>
+                <span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800">Coming soon</span>
+              </div>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">Online donations through Flutterwave are being configured.</p>
             </div>
           </div>
         </div>
@@ -254,6 +263,65 @@ $gatewayAvailability = [
   </div>
 </section>
 
+<section class="bg-slate-50 py-20">
+  <div class="mx-auto max-w-7xl px-4">
+    <div class="mb-10 max-w-3xl">
+      <div class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700">International &amp; Direct Giving</div>
+      <h2 class="text-3xl font-bold text-slate-950 md:text-4xl">More ways to support the mission</h2>
+      <p class="mt-3 text-lg leading-relaxed text-slate-600">Choose the transfer option available in your country. These direct methods are separate from online checkout.</p>
+    </div>
+
+    <div class="grid gap-6 lg:grid-cols-3">
+      <article class="group rounded-3xl border border-slate-200 bg-gradient-to-br from-white to-emerald-50 p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <span class="inline-flex rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-emerald-800">Canada</span>
+            <h3 class="mt-4 text-xl font-bold text-slate-950">Interac e-Transfer</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">Send your donation by Interac e-Transfer to:</p>
+          </div>
+          <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-emerald-700 text-white" aria-hidden="true">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 6.75A2.25 2.25 0 0 1 5.25 4.5h13.5A2.25 2.25 0 0 1 21 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 17.25V6.75Z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m4 6 8 6 8-6"/></svg>
+          </div>
+        </div>
+        <div class="mt-6 break-all rounded-2xl border border-emerald-100 bg-white px-4 py-4 font-semibold text-slate-900">rcnmedicalmissions@gmail.com</div>
+        <button type="button" class="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-emerald-800 px-5 py-3 font-semibold text-white transition hover:bg-emerald-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2" onclick="copyText('rcnmedicalmissions@gmail.com', 'Interac email copied')">Copy email</button>
+      </article>
+
+      <article class="group rounded-3xl border border-slate-200 bg-gradient-to-br from-white to-violet-50 p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <span class="inline-flex rounded-full bg-violet-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-violet-800">United States</span>
+            <h3 class="mt-4 text-xl font-bold text-slate-950">Zelle</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">Send your donation through Zelle to:</p>
+          </div>
+          <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-violet-700 text-lg font-extrabold text-white" aria-hidden="true">Z</div>
+        </div>
+        <div class="mt-6 break-all rounded-2xl border border-violet-100 bg-white px-4 py-4 font-semibold text-slate-900">rcnmedicalmissions@gmail.com</div>
+        <button type="button" class="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-violet-800 px-5 py-3 font-semibold text-white transition hover:bg-violet-900 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:ring-offset-2" onclick="copyText('rcnmedicalmissions@gmail.com', 'Zelle email copied')">Copy email</button>
+      </article>
+
+      <article class="group rounded-3xl border border-slate-200 bg-gradient-to-br from-white to-blue-50 p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <span class="inline-flex rounded-full bg-blue-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-blue-800">TapTap or LemFi</span>
+            <h3 class="mt-4 text-xl font-bold text-slate-950">Bank transfer</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">Use these recipient details in the TapTap or LemFi app.</p>
+          </div>
+          <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-blue-800 text-white" aria-hidden="true">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m3 9 9-5 9 5M5 10v8m4-8v8m5-8v8m4-8v8M3 20h18M2 9h20"/></svg>
+          </div>
+        </div>
+        <dl class="mt-6 space-y-3 rounded-2xl border border-blue-100 bg-white p-4 text-sm">
+          <div class="flex justify-between gap-3"><dt class="text-slate-500">Bank</dt><dd class="text-right font-semibold text-slate-900">First Bank</dd></div>
+          <div class="flex justify-between gap-3"><dt class="text-slate-500">Account name</dt><dd class="text-right font-semibold text-slate-900">RCN Medical Center Ltd/gte</dd></div>
+          <div class="flex justify-between gap-3"><dt class="text-slate-500">Account number</dt><dd class="font-mono text-right font-bold tracking-wide text-slate-950">2045571486</dd></div>
+        </dl>
+        <button type="button" class="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-blue-900 px-5 py-3 font-semibold text-white transition hover:bg-blue-950 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2" onclick="copyText('First Bank | RCN Medical Center Ltd/gte | 2045571486', 'TapTap / LemFi bank details copied')">Copy bank details</button>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="bg-white py-20">
   <div class="max-w-7xl mx-auto px-4">
     <div class="grid lg:grid-cols-2 gap-8">
@@ -270,11 +338,11 @@ $gatewayAvailability = [
         <div class="space-y-5 text-slate-200">
           <div>
             <div class="font-semibold text-white mb-1">Is my donation secure?</div>
-            <p class="text-sm">Yes. Online gateways route to secure hosted payment pages, and successful payments are re-verified server-side before confirmation.</p>
+            <p class="text-sm">Paystack sends online donations through secure checkout, and successful payments are re-verified server-side before confirmation.</p>
           </div>
           <div>
             <div class="font-semibold text-white mb-1">Which gateway should I use internationally?</div>
-            <p class="text-sm">For USD, GBP, and EUR, Flutterwave and PayPal are the primary choices. The form recommends the strongest option based on your selection.</p>
+            <p class="text-sm">Online checkout currently supports NGN through Paystack. For international donations, use one of the direct giving options or bank transfer details above.</p>
           </div>
           <div>
             <div class="font-semibold text-white mb-1">Can I still give by transfer?</div>
