@@ -37,6 +37,7 @@ $TYPE_CONFIG = [
   'newsletter' => ['limit' => 100, 'throttle_us' => 200000],
   'newsletter_test' => ['limit' => 10, 'throttle_us' => 0],
   'contact' => ['limit' => 50, 'throttle_us' => 0],
+  'password_reset' => ['limit' => 50, 'throttle_us' => 0],
 ];
 // Per-type max attempts (overrides via Admin Settings -> config.local.php)
 $TYPE_MAX_ATTEMPTS = [

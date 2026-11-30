@@ -310,6 +310,10 @@ include __DIR__ . '/../includes/header.php';
       </button>
     </form>
 
+    <p class="mt-4 text-center text-sm">
+      <a href="<?php echo url('admin/forgot-password.php'); ?>" class="text-blue-700 hover:underline">Forgot your password?</a>
+    </p>
+
     <div class="security-notice">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path
