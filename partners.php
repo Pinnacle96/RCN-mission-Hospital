@@ -51,10 +51,10 @@ $gatewayAvailability = [
         </div>
         <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
           Partner With Us Through
-          <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-300 to-yellow-200">Secure Multi-Currency Giving</span>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-300 to-yellow-200">Secure Giving</span>
         </h1>
         <p class="text-lg md:text-xl text-slate-200 max-w-3xl leading-relaxed mb-8">
-          Support missions, clinics, community outreach, and compassionate care through Paystack (NGN), Flutterwave (multi-currency), PayPal (USD/GBP/EUR), or direct bank transfer. Choose the currency, donation type, and gateway that work best for you.
+          Online donations are currently available in NGN through Paystack. International supporters can use the bank transfer details below while additional online currencies and gateways are being configured.
         </p>
         <div class="flex flex-wrap gap-4">
           <a href="#donate-now" class="inline-flex items-center justify-center rounded-xl px-7 py-4 font-semibold text-white shadow-xl hover:opacity-95" style="background: <?php echo RCN_GRADIENT; ?>;">
@@ -67,14 +67,14 @@ $gatewayAvailability = [
       </div>
       <div class="grid sm:grid-cols-2 gap-4">
         <div class="rounded-3xl border border-white/10 bg-white/10 p-6 backdrop-blur">
-          <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-2">Giving Channels</div>
-          <div class="text-3xl font-bold mb-2">3</div>
-          <p class="text-sm text-slate-200">Online gateways plus manual international transfer options.</p>
+          <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-2">Online Gateway</div>
+          <div class="text-3xl font-bold mb-2">Paystack</div>
+          <p class="text-sm text-slate-200">Available for online donations in NGN.</p>
         </div>
         <div class="rounded-3xl border border-white/10 bg-white/10 p-6 backdrop-blur">
-          <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-2">Currencies</div>
-          <div class="text-3xl font-bold mb-2">4</div>
-          <p class="text-sm text-slate-200">NGN, USD, GBP, and EUR donation flows with gateway-aware routing.</p>
+          <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-2">Online Currency</div>
+          <div class="text-3xl font-bold mb-2">NGN</div>
+          <p class="text-sm text-slate-200">USD, GBP, and EUR bank transfer details are listed below.</p>
         </div>
         <div class="rounded-3xl border border-white/10 bg-white/10 p-6 backdrop-blur sm:col-span-2">
           <div class="text-sm uppercase tracking-[0.2em] text-blue-200 mb-2">Why It Matters</div>
@@ -127,9 +127,9 @@ $gatewayAvailability = [
               <div class="block text-sm font-semibold text-slate-700 mb-3">Currency</div>
               <div class="grid grid-cols-2 md:grid-cols-4 gap-3" id="currencySelector">
                 <button type="button" class="currency-toggle active rounded-2xl border border-slate-300 px-4 py-4 font-semibold text-slate-800 transition" data-currency="NGN">NGN</button>
-                <button type="button" class="currency-toggle rounded-2xl border border-slate-300 px-4 py-4 font-semibold text-slate-800 transition" data-currency="USD">USD</button>
-                <button type="button" class="currency-toggle rounded-2xl border border-slate-300 px-4 py-4 font-semibold text-slate-800 transition" data-currency="GBP">GBP</button>
-                <button type="button" class="currency-toggle rounded-2xl border border-slate-300 px-4 py-4 font-semibold text-slate-800 transition" data-currency="EUR">EUR</button>
+                <button type="button" class="currency-toggle cursor-not-allowed rounded-2xl border border-slate-200 bg-slate-100 px-4 py-4 font-semibold text-slate-400 opacity-70" data-currency="USD" disabled aria-disabled="true" title="USD online donations are coming soon">USD <span class="block text-xs font-normal">Coming soon</span></button>
+                <button type="button" class="currency-toggle cursor-not-allowed rounded-2xl border border-slate-200 bg-slate-100 px-4 py-4 font-semibold text-slate-400 opacity-70" data-currency="GBP" disabled aria-disabled="true" title="GBP online donations are coming soon">GBP <span class="block text-xs font-normal">Coming soon</span></button>
+                <button type="button" class="currency-toggle cursor-not-allowed rounded-2xl border border-slate-200 bg-slate-100 px-4 py-4 font-semibold text-slate-400 opacity-70" data-currency="EUR" disabled aria-disabled="true" title="EUR online donations are coming soon">EUR <span class="block text-xs font-normal">Coming soon</span></button>
               </div>
             </div>
 
@@ -299,6 +299,7 @@ $gatewayAvailability = [
       currency: 'NGN',
       gateway: null
     };
+    const onlineCurrencies = ['NGN'];
 
     const supportMatrix = {
       one_time: {
@@ -426,18 +427,32 @@ $gatewayAvailability = [
           available: available,
           note: note
         };
-      });
+      }).filter(function(item) { return item.available; });
     }
 
     function setActiveButton(selector, attribute, value) {
       document.querySelectorAll(selector).forEach(function(button) {
-        button.classList.toggle('active', button.getAttribute(attribute) === value);
-        if (button.classList.contains('active')) {
+        if (button.disabled) return;
+        const isActive = button.getAttribute(attribute) === value;
+        button.classList.toggle('active', isActive);
+        button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        if (isActive) {
           button.classList.add('border-slate-950', 'bg-slate-950', 'text-white', 'shadow-lg');
           button.classList.remove('border-slate-300', 'text-slate-800');
         } else {
           button.classList.remove('border-slate-950', 'bg-slate-950', 'text-white', 'shadow-lg');
           button.classList.add('border-slate-300', 'text-slate-800');
+        }
+
+        const title = button.querySelector('span.block');
+        const description = button.querySelector('span.mt-1');
+        if (title) {
+          title.classList.toggle('text-white', isActive);
+          title.classList.toggle('text-slate-900', !isActive);
+        }
+        if (description) {
+          description.classList.toggle('text-white/75', isActive);
+          description.classList.toggle('text-slate-500', !isActive);
         }
       });
     }
@@ -470,8 +485,8 @@ $gatewayAvailability = [
 
       if (!gatewayCards.length) {
         state.gateway = null;
-        gatewayOptions.innerHTML = '<div class="rounded-2xl border border-amber-200 bg-amber-50 px-4 py-4 text-sm text-amber-800">No gateway is available for this combination. Try another currency or use bank transfer.</div>';
-        gatewaySummary.textContent = 'Manual transfer remains available for all listed currencies.';
+        gatewayOptions.innerHTML = '<div class="rounded-2xl border border-amber-200 bg-amber-50 px-4 py-4 text-sm text-amber-800">Online checkout is unavailable for this selection. Please use the bank transfer options below.</div>';
+        gatewaySummary.textContent = 'Bank transfer is available for manual donations.';
         return;
       }
 
@@ -511,7 +526,7 @@ $gatewayAvailability = [
 
     function renderGatewaySummary() {
       if (!state.gateway) {
-        gatewaySummary.textContent = 'No online gateway is configured for this selection yet. You can choose another option or use bank transfer.';
+        gatewaySummary.textContent = 'No online gateway is configured for this selection. Please use the bank transfer options below.';
         return;
       }
       const label = gatewayMeta[state.gateway].title;
@@ -621,7 +636,7 @@ $gatewayAvailability = [
         return;
       }
       if (!state.gateway) {
-        notify('error', 'No gateway available', 'Choose another currency or use bank transfer.');
+        notify('error', 'No gateway available', 'Please use the bank transfer options below.');
         return;
       }
 
@@ -644,6 +659,7 @@ $gatewayAvailability = [
 
     document.querySelectorAll('.currency-toggle').forEach(function(button) {
       button.addEventListener('click', function() {
+        if (this.disabled || !onlineCurrencies.includes(this.dataset.currency)) return;
         state.currency = this.dataset.currency;
         setActiveButton('.currency-toggle', 'data-currency', state.currency);
         renderAmountSuggestions();
